@@ -41,10 +41,11 @@ undergrad, to showcase projects to engineering/consulting firms.
   integrated systems"; "Recent work" shows 4 featured cards (plane, PID,
   capstone, nozzle)
 - Projects (index of all cards; SAE Micro Class Plane is deliberately FIRST)
-- About (intro paragraph deleted at user's request - keep it that way)
-- Resume (Education + Skills + languages/interests following the user's
-  current resume; Experience/Leadership
-  sections intentionally omitted)
+- About (merged with the old Resume page on 2026-11-11: Background,
+  Education, Skills & tools, Outside the lab; skills/languages/interests
+  follow the user's resume;
+  Experience/Leadership intentionally omitted). There is no separate Resume
+  page and NO resume download button/nav link - keep it that way
 - Contact
 
 ## Projects (projects/*.html, images in assets/images/)
