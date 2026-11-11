@@ -61,6 +61,8 @@ undergrad, to showcase projects to engineering/consulting firms.
 - project-template.html is a blank starter for new projects
 
 ## Content notes
+- The resume PDF was deleted from the site on 2026-11-11 (user wants no
+  resume download of any kind); do not re-add assets/resume/ or link a PDF
 - Contact email used site-wide: rudrap@engineering.upenn.edu
 
 ## To-do (next session)
