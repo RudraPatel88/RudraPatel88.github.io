@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Three-Bearing Swivel Nozzle - Rudra Patel</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="site-title" href="../index.html">Rudra Patel<span class="dot">.</span></a>
+      <nav class="site-nav">
+        <a href="../index.html">Home</a>
+        <a href="index.html">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header container">
+      <span class="label">// project</span>
+      <h1>Penn Jet Propulsion Three-Bearing Swivel Nozzle</h1>
+      <p>
+        FEA and CFD analysis of a three-bearing swivel thrust-vectoring
+        nozzle in Ansys for the Penn Jet Propulsion R&amp;D team.
+      </p>
+      <ul class="tag-list">
+        <li>FEA</li>
+        <li>CFD</li>
+        <li>Ansys Fluent</li>
+        <li>Thrust Vectoring</li>
+        <li>PJP</li>
+      </ul>
+    </div>
+
+    <section>
+      <div class="container">
+        <h2>Overview</h2>
+        <p class="muted">
+          As part of the Penn Jet Propulsion R&amp;D team, I analyzed a
+          three-bearing swivel thrust-vectoring nozzle. I ran Ansys FEA on
+          the nozzle at 3 deflection angles to assess stress at the
+          anticipated failure point, and selected 316 stainless steel for
+          the nozzle because it withstands the exhaust heat while remaining
+          cost-effective.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>CFD Analysis</h2>
+        <p class="muted">
+          I ran a 3D pressure-based CFD simulation of the swivel nozzle in
+          Ansys Fluent using the SST k-&omega; turbulence model, with
+          ideal-gas air and the nozzle at 0&deg; deflection. The pressure
+          inlet was set to 42 kPa gauge total pressure and 993 K total
+          temperature, with a 0 Pa gauge pressure outlet. I analyzed static
+          pressure, temperature, and velocity through the nozzle.
+        </p>
+        <div class="figure-grid">
+          <figure>
+            <img src="../assets/images/swivel-cfd-pressure.png" alt="Static pressure contour through the swivel nozzle" />
+            <figcaption class="image-caption">Static pressure contour</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/images/swivel-cfd-temperature.png" alt="Static temperature contour through the swivel nozzle" />
+            <figcaption class="image-caption">Static temperature contour</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/images/swivel-cfd-velocity.png" alt="Velocity magnitude contour through the swivel nozzle" />
+            <figcaption class="image-caption">Velocity magnitude contour</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Results</h2>
+        <p class="muted">
+          Static pressure reaches about 30 kPa gauge in the duct and drops to
+          ambient at the exit, while static temperature falls from about
+          981 K in the duct to 911 K at the exit as the flow expands. The
+          flow accelerates through the nozzle to a maximum of 435 m/s at the
+          exit, with an area-weighted exit velocity of 427 m/s, a mass flow
+          of 0.327 kg/s in and out, and a thin low-velocity boundary layer
+          at the walls. I verified the exhaust velocity against hand
+          calculations.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; 2026 Rudra Patel</span>
+      <span>
+        <a class="email-link" data-email="cnVkcmFwQGVuZ2luZWVyaW5nLnVwZW5uLmVkdQ==" href="#">Email</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

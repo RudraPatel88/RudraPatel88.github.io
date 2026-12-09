@@ -57,7 +57,12 @@ undergrad, to showcase projects to engineering/consulting firms.
   and slideshow)
 - nozzle-design-challenge (Penn Jet Propulsion, tags incl. PJP; FEA + CFD
   with Ansys Fluent images; title is "Penn Jet Propulsion Nozzle Design")
+- three-bearing-swivel-nozzle (Penn Jet Propulsion R&D; Ansys FEA at 3
+  deflection angles + Fluent CFD; 3 small contour images swivel-cfd-*.png;
+  user said NOT to mention the old 50 mm exit / planned rerun)
 - piston-cad-model, laser-cut-lighthouse, fidget-spinner (MEAM 1010)
+- micro-class-plane also has a "Built Aircraft" section with two cropped
+  photos (micro-class-plane-built-top/front.jpg)
 - project-template.html is a blank starter for new projects
 
 ## Content notes
@@ -75,8 +80,6 @@ undergrad, to showcase projects to engineering/consulting firms.
   Backup), and 2025 binder PID text (elevator/wrist setpoints, tuning kP
   with the "plug and chug" method). Ask before using any of it
 - Resolve discrepancy: resume says "4+ end effectors", site says "five"
-- Penn Jet Propulsion flap thrust vectoring work (on resume) is not on the
-  site yet
 - Plane page has one image and no results; piston/lighthouse/spinner pages
   have only an overview and CAD image (dimensions/tolerances/etc. optional)
 - Lighthouse photos have a cluttered background (clear acrylic can't be cut
